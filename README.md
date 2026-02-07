@@ -107,3 +107,7 @@ gcc output.s -o test_suite && \
 - **Parser**: Recursive descent parser that builds a struct-based Abstract Syntax Tree (AST).
 - **Code Generator**: Generates clean ARM64 assembly, following the AAPCS64 calling convention and handling stack alignment (16-byte).
 - **Symbol Table**: Manages nested scopes (global, function, block) and variable stack offsets using a vector-based implementation.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
